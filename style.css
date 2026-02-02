@@ -62,3 +62,20 @@ button:hover {
     margin: 6px 0;
     color: #333;
 }
+#resetar {
+    margin-left: 10px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #555;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#resetar:hover {
+    background: #777;
+}
+#resetar {
+    display: none;
+}
