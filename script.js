@@ -19,5 +19,17 @@ document.getElementById("buscar").addEventListener("click", function () {
 `;
             }
 resultado.style.display = "block"
+document.getElementById("buscar").style.display = "none";
+document.getElementById("resetar").style.display = "inline-block";
+
         })
+});
+document.getElementById("resetar").addEventListener("click", function () {
+    document.getElementById("cep").value = "";        
+    document.getElementById("resultado").innerHTML = ""; 
+    document.getElementById("resultado").style.display = "none";
+    
+    document.getElementById("resetar").style.display = "none";
+    document.getElementById("buscar").style.display = "inline-block";
+
 });
