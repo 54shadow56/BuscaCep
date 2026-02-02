@@ -18,6 +18,6 @@ document.getElementById("buscar").addEventListener("click", function () {
 <p><strong>Estado</strong> ${data.uf}</p>
 `;
             }
-
+resultado.style.display = "block"
         })
 });

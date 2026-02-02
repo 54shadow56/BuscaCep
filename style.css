@@ -39,7 +39,8 @@ button:hover {
 }
 
 .card-cep {
-    background: #ffffff;
+    display: none;
+    background: #ccc;
     width: 330px;
     margin: 30px auto;
     padding: 25px;
